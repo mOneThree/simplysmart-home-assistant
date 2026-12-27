@@ -1,0 +1,20 @@
+name: SimplySmart Porta
+version: "0.1.0"
+slug: simplysmart_porta
+description: Your SimplySmart lights in Home Assistant
+url: https://github.com/mOneThree/simplysmart-home-assistant
+image: ghcr.io/monethree/ss-porta
+stage: experimental
+arch:
+  - aarch64
+  - amd64
+init: true
+host_network: true
+services:
+  - mqtt:want
+ingress: true
+ingress_port: 8199
+panel_icon: mdi:lightbulb-group
+panel_title: SimplySmart
+backup_exclude:
+  - lights.json
